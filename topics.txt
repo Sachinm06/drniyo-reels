@@ -1,16 +1,34 @@
-# Dr NIYO Water Solutions — reel topics (one per line). Dr NIYO does NOT do overhead water tank cleaning — never use it.
-Free water test (TDS, bacteria, iron) for homes
-Well water (കിണർ വെള്ളം) bacteria / coliform — test and chlorination / UV
-Iron in well water — yellow stains, iron removal filter
-Hard water — white marks on taps/tiles, water softener
-RO purifier — when you need RO vs UV/UF (TDS test first)
-Water purifier service and filter replacement
-Boiled water is not 100% safe — chemicals stay; test + purifier
-Muddy / smelly well water — pressure sand filter and activated carbon filter
-Borewell water treatment
-UV water purifier for homes
-Commercial / industrial RO plants
-Water purifiers for hostels, offices and restaurants
-STP (sewage treatment plant) for flats and hotels
-ETP (effluent treatment plant) for industries
-Swimming pool filtration and maintenance for flats and villas
+# Dr NIYO daily reel topics — one per line. Edit freely. Lines starting with # are ignored.
+RO water purifier installation for homes
+UV / UF water purifiers
+RO + UV + UF + mineral combo purifiers
+Water purifier service and AMC (annual maintenance contract)
+Filter / candle / RO membrane replacement — when to change
+Under-sink and wall-mount purifiers
+Iron removal filter for well water (yellow stains, iron smell)
+Well water coliform / bacteria treatment
+Well chlorination and disinfection
+Borewell water treatment (hardness, high TDS)
+Pressure sand filter and activated carbon filter
+Whole-house water filter
+Water softener for hard water (white stains on taps and tiles)
+# Overhead water tank cleaning  (Dr NIYO does not do this service)
+Pre-filter / sediment filter for muddy water
+Free water test (TDS, pH, iron, bacteria)
+Lab water test report for hotels, hospitals and flats
+Commercial RO plant for offices, schools, hospitals
+Industrial RO and DM plants
+STP — Sewage Treatment Plant for flats and hotels
+ETP — Effluent Treatment Plant for factories
+Water ATM / packaged drinking water plant
+Water cooler with purifier for offices and schools
+Swimming pool filtration and maintenance
+Rainwater harvesting with filter
+Greywater recycling for gardening and flushing
+Saline water treatment / desalination for coastal areas
+Water systems for hotels and restaurants
+Aquarium and fish-pond filtration
+Myth: Does RO water remove all minerals?
+Myth: Is boiling water enough?
+Monsoon water-borne diseases (jaundice, typhoid) and safe water
+Mistakes people make when buying a water purifier
